@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p1", "slug": "eclipse-gown", "look": 1, "name": "Eclipse Gown", "category": "Evening", "kind": "gown",
+    "price": 18500, "compareAt": null, "edition": "Numbered edition of 8",
+    "material": "Liquid silk satin, hand-draped",
+    "description": "A floor-sweeping column of liquid satin, cut on the bias and draped by hand directly on the form. The bodice is sculpted from a single panel; the train falls like poured ink.",
+    "details": ["100% silk satin, woven in Como", "Hand-draped bodice, internal corsetry", "Bias-cut train", "Approx. 140 hours of atelier work", "Made to order in 8–10 weeks"],
+    "colors": [{ "name": "Noir", "hex": "#1a1a1c" }, { "name": "Champagne", "hex": "#c9b48f" }],
+    "sizes": { "FR 34": 1, "FR 36": 2, "FR 38": 2, "FR 40": 1 },
+    "images": [], "tone": "#1a1a1c", "featured": true, "active": true, "isNew": true
+  },
+  {
+    "id": "p2", "slug": "monolith-cocoon-coat", "look": 2, "name": "Monolith Cocoon Coat", "category": "Outerwear", "kind": "coat",
+    "price": 9600, "compareAt": null, "edition": "Numbered edition of 20",
+    "material": "Double-faced cashmere",
+    "description": "An architectural cocoon in double-faced cashmere, its volume held without lining or padding — only the precision of the cut. Concealed closure, dropped shoulder, a silhouette that exists in its own space.",
+    "details": ["100% double-faced cashmere", "Hand-finished seams, unlined", "Concealed horn buttons", "Made in Italy"],
+    "colors": [{ "name": "Graphite", "hex": "#4a4a4d" }, { "name": "Bone", "hex": "#d8d0c2" }],
+    "sizes": { "XS": 2, "S": 3, "M": 3, "L": 2 },
+    "images": [], "tone": "#4a4a4d", "featured": true, "active": true, "isNew": true
+  },
+  {
+    "id": "p3", "slug": "sacrament-cape", "look": 3, "name": "Sacrament Cape", "category": "Outerwear", "kind": "cape",
+    "price": 7900, "compareAt": null, "edition": "Numbered edition of 15",
+    "material": "Wool crepe, silk lining",
+    "description": "A sweeping cape that falls from a high, sculpted collar to mid-calf. Movement becomes part of the garment.",
+    "details": ["Virgin wool crepe", "Silk charmeuse lining", "Hidden arm openings", "Made in France"],
+    "colors": [{ "name": "Oxblood", "hex": "#5a1a1f" }, { "name": "Noir", "hex": "#1a1a1c" }],
+    "sizes": { "One size": 6 },
+    "images": [], "tone": "#5a1a1f", "featured": true, "active": true, "isNew": false
+  },
+  {
+    "id": "p4", "slug": "vesper-column-dress", "look": 4, "name": "Vesper Column Dress", "category": "Evening", "kind": "dress",
+    "price": 6400, "compareAt": null, "edition": "Numbered edition of 25",
+    "material": "Silk crepe, cowl neckline",
+    "description": "A narrow column in heavy silk crepe with a deep, fluid cowl. Severe from a distance, intimate up close.",
+    "details": ["Heavy silk crepe", "Bias-cut cowl neckline", "Open back", "Made in Italy"],
+    "colors": [{ "name": "Silver", "hex": "#9a9aa0" }, { "name": "Noir", "hex": "#1a1a1c" }],
+    "sizes": { "FR 34": 2, "FR 36": 3, "FR 38": 3, "FR 40": 2 },
+    "images": [], "tone": "#9a9aa0", "featured": true, "active": true, "isNew": true
+  },
+  {
+    "id": "p5", "slug": "axiom-tailored-jacket", "look": 5, "name": "Axiom Tailored Jacket", "category": "Tailoring", "kind": "blazer",
+    "price": 4850, "compareAt": null, "edition": null,
+    "material": "Grain de poudre wool",
+    "description": "A sharply constructed jacket with an exaggerated shoulder and a waist cut close to the body. Full canvas, hand-padded lapels.",
+    "details": ["Grain de poudre virgin wool", "Full canvas construction", "Hand-padded peak lapels", "Silk lining"],
+    "colors": [{ "name": "Noir", "hex": "#1a1a1c" }, { "name": "Bone", "hex": "#d8d0c2" }],
+    "sizes": { "FR 34": 2, "FR 36": 3, "FR 38": 3, "FR 40": 2, "FR 42": 1 },
+    "images": [], "tone": "#26262a", "featured": true, "active": true, "isNew": false
+  },
+  {
+    "id": "p6", "slug": "axiom-wide-trouser", "look": 6, "name": "Axiom Wide Trouser", "category": "Tailoring", "kind": "trouser",
+    "price": 2300, "compareAt": null, "edition": null,
+    "material": "Grain de poudre wool",
+    "description": "High-waisted, floor-grazing trousers with a razor crease. The counterpart to the Axiom jacket.",
+    "details": ["Grain de poudre virgin wool", "High rise, extended hem", "Pressed crease", "Made in Italy"],
+    "colors": [{ "name": "Noir", "hex": "#1a1a1c" }, { "name": "Bone", "hex": "#d8d0c2" }],
+    "sizes": { "FR 34": 3, "FR 36": 4, "FR 38": 4, "FR 40": 3, "FR 42": 2 },
+    "images": ["/img/scene/spotlight.jpg"], "tone": "#2c2c30", "featured": false, "active": true, "isNew": false
+  },
+  {
+    "id": "p7", "slug": "silence-funnel-knit", "look": 7, "name": "Silence Funnel Knit", "category": "Knitwear", "kind": "knit",
+    "price": 3200, "compareAt": null, "edition": null,
+    "material": "12-ply cashmere",
+    "description": "A heavyweight funnel-neck sweater knitted from 12-ply cashmere. Weighty, enveloping, silent.",
+    "details": ["100% 12-ply cashmere", "Oversized fit", "Fully fashioned", "Made in Scotland"],
+    "colors": [{ "name": "Bone", "hex": "#d8d0c2" }, { "name": "Graphite", "hex": "#4a4a4d" }],
+    "sizes": { "XS": 2, "S": 3, "M": 3, "L": 2 },
+    "images": [], "tone": "#d8d0c2", "featured": false, "active": true, "isNew": false
+  },
+  {
+    "id": "p8", "slug": "relic-corset-bodice", "look": 8, "name": "Relic Corset Bodice", "category": "Evening", "kind": "corset",
+    "price": 3900, "compareAt": null, "edition": "Numbered edition of 30",
+    "material": "Silk duchesse, hand-set boning",
+    "description": "A structured bodice in silk duchesse, boned by hand and laced at the back. Worn alone or over tailoring.",
+    "details": ["Silk duchesse satin", "16 hand-set bones", "Back lacing", "Made in France"],
+    "colors": [{ "name": "Champagne", "hex": "#c9b48f" }, { "name": "Noir", "hex": "#1a1a1c" }],
+    "sizes": { "FR 34": 2, "FR 36": 3, "FR 38": 3, "FR 40": 1 },
+    "images": [], "tone": "#c9b48f", "featured": false, "active": true, "isNew": true
+  },
+  {
+    "id": "p9", "slug": "orbit-sculpture-bag", "look": 9, "name": "Orbit Sculpture Bag", "category": "Leather Goods", "kind": "bag",
+    "price": 5600, "compareAt": null, "edition": null,
+    "material": "Box calfskin, palladium hardware",
+    "description": "A crescent bag moulded from a single piece of box calfskin, its handle forged in palladium-finished brass.",
+    "details": ["Box calfskin", "Palladium-finished brass handle", "Suede interior", "Made in Italy"],
+    "colors": [{ "name": "Noir", "hex": "#1a1a1c" }, { "name": "Oxblood", "hex": "#5a1a1f" }],
+    "sizes": { "One size": 5 },
+    "images": [], "tone": "#1d1d20", "featured": true, "active": true, "isNew": false
+  }
+]

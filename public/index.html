@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070707" />
+  <title>Maison</title>
+  <meta name="description" content="Haute ready-to-wear in numbered editions. Sculpted in shadow, revealed in light." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Intro: house lights down, then the stage lights up -->
+  <div class="intro" id="intro"><span class="intro-logo" id="introLogo"></span></div>
+
+  <header class="header" id="header">
+    <button class="text-btn" id="menuBtn" aria-label="Open menu"><span class="burger"></span><span class="hide-sm">Menu</span></button>
+    <a href="#/" class="logo" id="logo" aria-label="Home"></a>
+    <button class="text-btn" id="bagBtn" aria-label="Shopping bag"><span class="hide-sm">Bag</span> <span class="bag-count" id="bagCount">0</span></button>
+  </header>
+
+  <!-- Full-screen menu -->
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="menu-inner">
+      <a href="#/collection"><i>01</i>The Collection</a>
+      <a href="#/collection?cat=Evening"><i>02</i>Evening</a>
+      <a href="#/collection?cat=Outerwear"><i>03</i>Outerwear</a>
+      <a href="#/collection?cat=Tailoring"><i>04</i>Tailoring</a>
+      <a href="#/collection?cat=Leather%20Goods"><i>05</i>Leather Goods</a>
+      <a href="#/maison"><i>06</i>The Maison</a>
+      <a href="#/services"><i>07</i>Client Services</a>
+    </div>
+    <p class="menu-foot" id="menuFoot"></p>
+  </nav>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-mark" id="footMark"></div>
+    <div class="footer-grid">
+      <div><h4>Maison</h4><a href="#/maison">The House</a><a href="#/collection">The Collection</a></div>
+      <div><h4>Client Services</h4><a href="#/services">Shipping &amp; Returns</a><a href="#/services">Private Appointments</a><a id="footEmail" href="#">Contact</a></div>
+      <div><h4>Correspondence</h4>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="Email address" required aria-label="Email" />
+          <button aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright" id="copy"></p>
+  </footer>
+
+  <!-- Bag drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping bag">
+    <div class="drawer-head">
+      <h3>Your Selection</h3>
+      <button class="text-btn" id="closeBag">Close</button>
+    </div>
+    <div class="drawer-body" id="bagItems"></div>
+    <div class="drawer-foot" id="bagFoot"></div>
+  </aside>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="toast" id="toast"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
