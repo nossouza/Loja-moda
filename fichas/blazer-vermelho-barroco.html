@@ -1,0 +1,344 @@
+<title>Blazer Vermelho Barroco</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: ficha de ateliê — cabeçalho de identificação, desenho técnico frente/costas lado a lado, depois tabelas e listas de produção em uma coluna de leitura. */
+:root {
+  --paper: #f5f4f2;
+  --sheet: #ffffff;
+  --ink: #1c1a1e;
+  --muted: #6b6770;
+  --line: #dcd9de;
+  --red: #a8141f;
+  --red-soft: rgba(168, 20, 31, .10);
+  --zone: #6f7178;
+  --zone-fill: rgba(80, 82, 90, .16);
+  --garment: #c51d2a;
+  --garment-edge: #7d0f17;
+  --display: 'Bodoni Moda', 'Didot', Georgia, serif;
+  --body: 'Jost', 'Helvetica Neue', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #121114; --sheet: #1a191d; --ink: #ece9ee; --muted: #a29ea8; --line: #312e35;
+  --red: #ec5a64; --red-soft: rgba(236, 90, 100, .14); --zone: #c9cbd1; --zone-fill: rgba(220, 222, 230, .22);
+  --garment: #b41a26; --garment-edge: #e0505a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #121114; --sheet: #1a191d; --ink: #ece9ee; --muted: #a29ea8; --line: #312e35;
+  --red: #ec5a64; --red-soft: rgba(236, 90, 100, .14); --zone: #c9cbd1; --zone-fill: rgba(220, 222, 230, .22);
+  --garment: #b41a26; --garment-edge: #e0505a; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-weight: 300; font-size: 15.5px; line-height: 1.65; margin: 0; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 56px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(36px, 6vw, 64px); }
+h2 { font-size: clamp(26px, 3.4vw, 36px); }
+h3 { font-size: 20px; }
+p { margin: 0; max-width: 68ch; }
+.label { font-family: var(--body); font-size: 11px; font-weight: 400; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); font-size: 12.5px; }
+section { display: flex; flex-direction: column; gap: 22px; }
+.sec-head { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.sec-head .mono { color: var(--red); }
+
+/* Header block */
+.idcard { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+.idcard .meta { display: grid; grid-template-columns: auto auto; gap: 4px 18px; font-size: 13px; }
+.idcard .meta dt { color: var(--muted); }
+.idcard .meta dd { margin: 0; font-family: var(--mono); font-size: 12.5px; }
+.lede { font-size: 17px; color: var(--ink); }
+.lede em { font-family: var(--display); font-style: italic; font-size: 1.1em; }
+
+/* Drawing */
+.flats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.flat { background: var(--sheet); border: 1px solid var(--line); padding: 18px 18px 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.flat svg { width: 100%; height: auto; display: block; }
+.flat .g-body { fill: var(--garment); stroke: var(--garment-edge); stroke-width: 1.4; stroke-linejoin: round; }
+.flat .g-detail { fill: none; stroke: var(--garment-edge); stroke-width: 1; }
+.flat .g-dash { fill: none; stroke: var(--ink); stroke-width: .8; stroke-dasharray: 4 4; opacity: .55; }
+.flat .g-neck { fill: var(--sheet); stroke: var(--garment-edge); stroke-width: 1.2; }
+.flat .zone { fill: url(#embro); stroke: var(--zone); stroke-width: 1.2; }
+.flat .zone-light { fill: url(#embroLight); stroke: var(--zone); stroke-width: 1; stroke-dasharray: 3 2; }
+.flat .btn { fill: var(--zone); stroke: var(--ink); stroke-width: .8; }
+.flat .tag circle { fill: var(--sheet); stroke: var(--ink); stroke-width: 1; }
+.flat .tag text { fill: var(--ink); font-family: var(--mono); font-size: 11px; text-anchor: middle; dominant-baseline: central; }
+.flat .leader { stroke: var(--ink); stroke-width: .7; }
+.flat .cap { display: flex; justify-content: space-between; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 18px; height: 12px; border: 1px solid var(--zone); display: inline-block; }
+.legend .dense { background: repeating-linear-gradient(45deg, var(--zone) 0 1.5px, transparent 1.5px 4px); }
+.legend .light { background: repeating-linear-gradient(45deg, var(--zone) 0 1px, transparent 1px 7px); border-style: dashed; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--sheet); }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+th { font-weight: 400; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); background: var(--paper); }
+tr:last-child td { border-bottom: 0; }
+td.z { font-family: var(--mono); color: var(--red); width: 44px; }
+
+/* Palette */
+.palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.chip { background: var(--sheet); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.chip .sw { height: 64px; border-bottom: 1px solid var(--line); }
+.chip .tx { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.chip .tx b { font-weight: 500; }
+.chip .tx span { color: var(--muted); font-size: 12.5px; }
+.chip.no { opacity: .9; }
+.chip.no .sw { position: relative; }
+.chip.no .sw::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top right, transparent calc(50% - 1px), var(--ink) calc(50% - 1px), var(--ink) calc(50% + 1px), transparent calc(50% + 1px)); opacity: .7; }
+
+/* Checklists */
+.checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; background: var(--sheet); border: 1px solid var(--line); }
+.checks li { border-bottom: 1px solid var(--line); }
+.checks li:last-child { border-bottom: 0; }
+.checks label { display: grid; grid-template-columns: 22px 1fr; gap: 14px; padding: 14px 16px; cursor: pointer; align-items: start; }
+.checks input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--red); }
+.checks input:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.checks .t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.checks .t b { font-weight: 500; }
+.checks .t span { color: var(--muted); font-size: 14px; }
+.checks input:checked + .t b { text-decoration: line-through; text-decoration-color: var(--red); }
+ol.checks { counter-reset: step; }
+ol.checks label { grid-template-columns: 34px 22px 1fr; }
+ol.checks label::before { counter-increment: step; content: counter(step, decimal-leading-zero); font-family: var(--mono); font-size: 12.5px; color: var(--red); padding-top: 3px; }
+.progress { font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.note { border-left: 2px solid var(--red); background: var(--red-soft); padding: 14px 18px; display: flex; flex-direction: column; gap: 6px; }
+.note b { font-weight: 500; }
+.avoid { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.avoid li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
+.avoid li::before { content: '×'; font-family: var(--display); color: var(--red); font-size: 20px; line-height: 1.2; }
+.label-box { background: var(--sheet); border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; gap: 8px; text-align: center; align-items: center; }
+.label-box .brand { font-family: var(--display); letter-spacing: .4em; padding-left: .4em; font-size: 20px; }
+.label-box .lines { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 18px; }
+
+@media (max-width: 760px) {
+  .flats, .two { grid-template-columns: 1fr; }
+  .idcard { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+
+  <header class="idcard">
+    <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+      <span class="label">Ficha técnica · Peça única</span>
+      <h1>Blazer Vermelho Barroco</h1>
+      <p class="lede">Blazer vintage transformado à mão: corte acinturado, forro de seda e um bordado de joia <em>barroco</em> em prata envelhecida, concentrado nos ombros, na gola e no alto das costas.</p>
+    </div>
+    <dl class="meta">
+      <dt>Ref.</dt><dd>BLZ-001</dd>
+      <dt>Base</dt><dd>Blazer vintage vermelho</dd>
+      <dt>Tipo</dt><dd>Upcycling · peça única</dd>
+      <dt>Status</dt><dd>Em desenvolvimento</dd>
+    </dl>
+  </header>
+
+  <section>
+    <div class="sec-head"><span class="mono">01</span><h2>Desenho técnico</h2></div>
+    <p>As áreas hachuradas recebem bordado. Hachura cheia é bordado denso, com aplicação barroca, fio metálico e cristais. Hachura tracejada é bordado leve, só um contorno fino. Todo o bordado é espelhado em relação à linha do centro das costas.</p>
+    <div class="flats">
+      <figure class="flat" style="margin:0">
+        <svg viewBox="0 0 300 380" role="img" aria-label="Desenho da frente do blazer com as áreas de bordado na gola, lapelas e ombros">
+          <defs>
+            <pattern id="embro" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--zone-fill)"/><line x1="0" y1="0" x2="0" y2="5" stroke="var(--zone)" stroke-width="1.6"/></pattern>
+            <pattern id="embroLight" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="var(--zone)" stroke-width=".9"/></pattern>
+          </defs>
+          <path class="g-body" d="M62,48 Q40,56 34,82 L18,300 L50,304 L70,132 Z"/>
+          <path class="g-body" d="M238,48 Q260,56 266,82 L282,300 L250,304 L230,132 Z"/>
+          <path class="g-body" d="M118,28 Q98,34 62,48 L58,120 Q66,172 76,206 Q66,262 64,346 L236,346 Q234,262 224,206 Q234,172 242,120 L238,48 Q202,34 182,28 Z"/>
+          <path class="g-neck" d="M122,34 L150,214 L178,34 Q150,40 122,34 Z"/>
+          <path class="g-detail" d="M150,214 L150,346"/>
+          <path class="g-detail" d="M92,254 L122,254 M178,254 L208,254"/>
+          <path class="g-detail" d="M100,140 Q104,200 102,246 M200,140 Q196,200 198,246"/>
+          <path class="g-dash" d="M34,82 Q52,92 70,132 M266,82 Q248,92 230,132"/>
+          <path class="zone" d="M118,28 L132,30 L128,54 L110,60 L104,42 Z"/>
+          <path class="zone" d="M182,28 L168,30 L172,54 L190,60 L196,42 Z"/>
+          <path class="zone-light" d="M110,60 L96,74 L148,208 L126,58 Z"/>
+          <path class="zone-light" d="M190,60 L204,74 L152,208 L174,58 Z"/>
+          <path class="zone" d="M62,48 Q86,40 104,42 L98,70 Q76,78 60,92 Z"/>
+          <path class="zone" d="M238,48 Q214,40 196,42 L202,70 Q224,78 240,92 Z"/>
+          <circle class="btn" cx="150" cy="220" r="5"/>
+          <g class="tag"><line class="leader" x1="118" y1="40" x2="96" y2="14"/><circle cx="90" cy="12" r="9"/><text x="90" y="12">C</text></g>
+          <g class="tag"><line class="leader" x1="118" y1="130" x2="22" y2="160"/><circle cx="14" cy="162" r="9"/><text x="14" y="162">D</text></g>
+          <g class="tag"><line class="leader" x1="240" y1="70" x2="278" y2="40"/><circle cx="284" cy="34" r="9"/><text x="284" y="34">B</text></g>
+          <g class="tag"><line class="leader" x1="156" y1="222" x2="214" y2="232"/><circle cx="222" cy="234" r="9"/><text x="222" y="234">E</text></g>
+        </svg>
+        <div class="cap"><span class="label">Frente</span><span class="mono" style="color:var(--muted)">aberto</span></div>
+      </figure>
+      <figure class="flat" style="margin:0">
+        <svg viewBox="0 0 300 380" role="img" aria-label="Desenho das costas do blazer com a medalha central, os ombros e a gola bordados">
+          <path class="g-body" d="M62,48 Q40,56 34,82 L18,300 L50,304 L70,132 Z"/>
+          <path class="g-body" d="M238,48 Q260,56 266,82 L282,300 L250,304 L230,132 Z"/>
+          <path class="g-body" d="M118,28 Q98,34 62,48 L58,120 Q66,172 76,206 Q66,262 64,346 L236,346 Q234,262 224,206 Q234,172 242,120 L238,48 Q202,34 182,28 Z"/>
+          <path class="g-dash" d="M150,44 L150,346"/>
+          <path class="g-detail" d="M104,60 Q112,200 108,346 M196,60 Q188,200 192,346"/>
+          <path class="zone" d="M118,28 Q150,20 182,28 L180,46 Q150,40 120,46 Z"/>
+          <path class="zone" d="M62,48 Q92,38 116,46 L112,78 Q86,84 60,100 Z"/>
+          <path class="zone" d="M238,48 Q208,38 184,46 L188,78 Q214,84 240,100 Z"/>
+          <path class="zone" d="M150,58 L176,84 L184,110 L170,134 L150,150 L130,134 L116,110 L124,84 Z"/>
+          <path class="zone-light" d="M132,140 L124,176 L130,176 L136,144 Z M168,140 L176,176 L170,176 L164,144 Z M146,152 L146,196 L154,196 L154,152 Z"/>
+          <circle class="zone" cx="127" cy="180" r="4"/><circle class="zone" cx="173" cy="180" r="4"/><circle class="zone" cx="150" cy="200" r="5"/>
+          <g class="tag"><line class="leader" x1="176" y1="104" x2="230" y2="150"/><circle cx="238" cy="156" r="9"/><text x="238" y="156">A</text></g>
+          <g class="tag"><line class="leader" x1="70" y1="70" x2="22" y2="40"/><circle cx="16" cy="34" r="9"/><text x="16" y="34">B</text></g>
+          <g class="tag"><line class="leader" x1="168" y1="32" x2="210" y2="12"/><circle cx="218" cy="10" r="9"/><text x="218" y="10">C</text></g>
+          <g class="tag"><line class="leader" x1="154" y1="190" x2="214" y2="214"/><circle cx="222" cy="218" r="9"/><text x="222" y="218">F</text></g>
+        </svg>
+        <div class="cap"><span class="label">Costas</span><span class="mono" style="color:var(--muted)">linha tracejada = centro</span></div>
+      </figure>
+    </div>
+    <div class="legend">
+      <span><i class="dense"></i>Bordado denso</span>
+      <span><i class="light"></i>Bordado leve (contorno)</span>
+      <span>O desenho mostra posições e proporções. As medidas finais saem do molde em papel, no blazer já ajustado.</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">02</span><h2>Zonas de bordado</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Zona</th><th>Onde</th><th>Tamanho de referência</th><th>O que vai</th><th>Densidade</th></tr></thead>
+        <tbody>
+          <tr><td class="z">A</td><td>Medalha no centro das costas, logo abaixo da gola</td><td>Cerca de 1/3 da largura das costas</td><td>Aplicação barroca principal, fio metálico em relevo, cristal grande no centro em garra</td><td>Densa. Peça mais importante da roupa</td></tr>
+          <tr><td class="z">B</td><td>Os dois ombros, frente e costas, como dragona</td><td>Da costura do ombro até cerca de 6 a 8 cm para baixo</td><td>Aplicações barrocas menores espelhadas, cristais transparentes, miçanga preta preenchendo</td><td>Densa</td></tr>
+          <tr><td class="z">C</td><td>Gola inteira (pé e virada)</td><td>Toda a gola</td><td>Fio metálico e miçanga preta pequena, cristais pequenos alternados</td><td>Densa, mas baixa em relevo, para a gola dobrar</td></tr>
+          <tr><td class="z">D</td><td>Lapelas, só na borda</td><td>Faixa de 1 a 1,5 cm acompanhando a borda</td><td>Linha de miçanga preta com um cristal a intervalos regulares</td><td>Leve. Liga a gola ao botão</td></tr>
+          <tr><td class="z">E</td><td>Fechamento da frente</td><td>1 botão</td><td>Botão-joia de metal com cristal ou pedra preta. Mangas: botões de metal combinando</td><td>Pontual</td></tr>
+          <tr><td class="z">F</td><td>Pingentes abaixo da medalha</td><td>3 gotas, a do meio maior</td><td>Gotas de cristal ou pedra preta em garra, presas por fio de miçanga</td><td>Leve</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>Fica limpo, sem bordado:</b><span>barra, punhos, bolsos e todo o corpo da frente abaixo das lapelas. O vermelho limpo é o que faz o bordado parecer joia.</span></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">03</span><h2>Paleta</h2></div>
+    <div class="palette">
+      <div class="chip"><div class="sw" style="background:#b8141f"></div><div class="tx"><b>Vermelho base</b><span>O blazer</span></div></div>
+      <div class="chip"><div class="sw" style="background:linear-gradient(135deg,#5b5d62,#a7a9ad 45%,#6d6f74)"></div><div class="tx"><b>Prata envelhecida</b><span>Metal principal</span></div></div>
+      <div class="chip"><div class="sw" style="background:linear-gradient(135deg,#2a2b2f,#55575c 50%,#2e2f33)"></div><div class="tx"><b>Grafite</b><span>Sombras e relevo</span></div></div>
+      <div class="chip"><div class="sw" style="background:#0d0d0f"></div><div class="tx"><b>Preto jato</b><span>Miçangas e pedras</span></div></div>
+      <div class="chip"><div class="sw" style="background:radial-gradient(circle at 35% 35%,#ffffff,#d9dde3 40%,#9aa1ab)"></div><div class="tx"><b>Cristal</b><span>Brilho</span></div></div>
+      <div class="chip"><div class="sw" style="background:#0f5b4a"></div><div class="tx"><b>Esmeralda</b><span>No máximo 2 a 4 pedras</span></div></div>
+      <div class="chip no"><div class="sw" style="background:linear-gradient(135deg,#c9a24a,#f0d98a 50%,#b08a35)"></div><div class="tx"><b>Dourado</b><span>Não usar: vira figurino</span></div></div>
+      <div class="chip no"><div class="sw" style="background:linear-gradient(90deg,#7b5cff,#33d1b0,#ffd34d,#ff6a8a)"></div><div class="tx"><b>Furta-cor</b><span>Não usar: parece bijuteria</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">04</span><h2>Materiais</h2><span class="progress" id="matProgress" style="margin-left:auto"></span></div>
+    <ul class="checks" data-group="mat">
+      <li><label><input type="checkbox" id="m1"><span class="t"><b>Aplicações barrocas de strass e metal</b><span>Prata envelhecida ou grafite, todas na mesma cor de metal. 1 grande para a zona A e pares iguais para os ombros. Evite base plástica.</span></span></label></li>
+      <li><label><input type="checkbox" id="m2"><span class="t"><b>Cristais para costurar, em garra de metal (montées)</b><span>Transparentes, Preciosa ou Swarovski. Tamanhos variados. Use os seus atuais só para testar no retalho.</span></span></label></li>
+      <li><label><input type="checkbox" id="m3"><span class="t"><b>Pedras pretas em garra</b><span>Para as gotas da zona F e pontos de contraste.</span></span></label></li>
+      <li><label><input type="checkbox" id="m4"><span class="t"><b>Miçangas pretas 11/0 e 15/0</b><span>Miyuki ou Toho. As 6/0 que você tem ficam fora da peça final.</span></span></label></li>
+      <li><label><input type="checkbox" id="m5"><span class="t"><b>Canutilhos pretos ou grafite</b><span>Para linhas e raios dentro das medalhas.</span></span></label></li>
+      <li><label><input type="checkbox" id="m6"><span class="t"><b>Fio metálico em espiral (cannetille ou bullion)</b><span>Prata envelhecida. É o que dá o relevo da referência.</span></span></label></li>
+      <li><label><input type="checkbox" id="m7"><span class="t"><b>Entretela leve de colar</b><span>Atrás de todas as zonas densas. Sem ela, o peso deforma os ombros.</span></span></label></li>
+      <li><label><input type="checkbox" id="m8"><span class="t"><b>Seda para o forro</b><span>Charmeuse ou crepe de chine, preto ou vermelho escuro. Comprar com sobra.</span></span></label></li>
+      <li><label><input type="checkbox" id="m9"><span class="t"><b>Botões-joia de metal</b><span>1 grande para a frente e os menores para as mangas, todos combinando.</span></span></label></li>
+      <li><label><input type="checkbox" id="m10"><span class="t"><b>Linha forte de bordar e agulhas de miçanga</b><span>Linha preta encerada ou de nylon para bordado.</span></span></label></li>
+      <li><label><input type="checkbox" id="m11"><span class="t"><b>Papel manteiga ou papel de molde</b><span>Para desenhar o bordado em tamanho real.</span></span></label></li>
+      <li><label><input type="checkbox" id="m12"><span class="t"><b>Retalho do mesmo tipo de tecido</b><span>Para testar pontos, peso e brilho antes de tocar no blazer.</span></span></label></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">05</span><h2>Etapas de produção</h2><span class="progress" id="stepProgress" style="margin-left:auto"></span></div>
+    <ol class="checks" data-group="step">
+      <li><label><input type="checkbox" id="s1"><span class="t"><b>Fotografar e registrar a etiqueta</b><span>Foto da etiqueta de composição e da marca original. Isso define o que pode ser dito na loja.</span></span></label></li>
+      <li><label><input type="checkbox" id="s2"><span class="t"><b>Tirar o forro antigo</b><span>Guardar como molde para cortar o forro novo.</span></span></label></li>
+      <li><label><input type="checkbox" id="s3"><span class="t"><b>Ajustar a modelagem</b><span>Acinturar com pences e pelas costuras laterais e das costas. Reduzir as ombreiras. Provar no manequim e numa pessoa.</span></span></label></li>
+      <li><label><input type="checkbox" id="s4"><span class="t"><b>Desenhar o bordado em tamanho real</b><span>Em papel, metade de cada zona, depois espelhar. Prender com alfinetes no blazer e fotografar.</span></span></label></li>
+      <li><label><input type="checkbox" id="s5"><span class="t"><b>Aprovar o desenho</b><span>Mandar a foto para avaliação antes de costurar qualquer coisa.</span></span></label></li>
+      <li><label><input type="checkbox" id="s6"><span class="t"><b>Fazer uma amostra no retalho</b><span>Um pedaço de medalha com todos os materiais. Conferir brilho no refletor, peso e firmeza.</span></span></label></li>
+      <li><label><input type="checkbox" id="s7"><span class="t"><b>Colar a entretela</b><span>Por dentro, atrás das zonas A, B e C.</span></span></label></li>
+      <li><label><input type="checkbox" id="s8"><span class="t"><b>Transferir o desenho para o tecido</b><span>Com giz de alfaiate ou alinhavo, conferindo a simetria pela linha do centro.</span></span></label></li>
+      <li><label><input type="checkbox" id="s9"><span class="t"><b>Bordar da maior peça para a menor</b><span>A, depois B, C, F e por último D. Pontos só pelo tecido de fora.</span></span></label></li>
+      <li><label><input type="checkbox" id="s10"><span class="t"><b>Conferir firmeza</b><span>Puxar de leve cada pedra. Nenhuma pode mexer.</span></span></label></li>
+      <li><label><input type="checkbox" id="s11"><span class="t"><b>Montar o forro de seda novo</b><span>Com prega de folga nas costas para o movimento.</span></span></label></li>
+      <li><label><input type="checkbox" id="s12"><span class="t"><b>Trocar os botões</b><span>Frente e mangas.</span></span></label></li>
+      <li><label><input type="checkbox" id="s13"><span class="t"><b>Passar a peça</b><span>Pelo avesso, com pano por cima, sem pressionar o bordado.</span></span></label></li>
+      <li><label><input type="checkbox" id="s14"><span class="t"><b>Fotografar para a loja</b><span>Fundo preto, uma luz de cima, vertical. Frente, costas e detalhe da medalha.</span></span></label></li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">06</span><h2>Controle de qualidade</h2></div>
+    <div class="two">
+      <ul class="checks" data-group="qc">
+        <li><label><input type="checkbox" id="q1"><span class="t"><b>Simetria</b><span>Lados espelhados, conferidos com régua a partir do centro.</span></span></label></li>
+        <li><label><input type="checkbox" id="q2"><span class="t"><b>Avesso limpo</b><span>Sem nós aparentes nem pontos puxados no forro.</span></span></label></li>
+        <li><label><input type="checkbox" id="q3"><span class="t"><b>Caimento</b><span>Ombros não caem com o peso. Gola dobra sem quebrar o bordado.</span></span></label></li>
+        <li><label><input type="checkbox" id="q4"><span class="t"><b>Conforto</b><span>Nenhuma pedra arranha o pescoço ou os braços.</span></span></label></li>
+      </ul>
+      <ul class="checks" data-group="qc2">
+        <li><label><input type="checkbox" id="q5"><span class="t"><b>Brilho sob o refletor</b><span>Testado com uma luz forte de cima, como no site.</span></span></label></li>
+        <li><label><input type="checkbox" id="q6"><span class="t"><b>Uma só cor de metal</b><span>Nenhuma peça mais clara ou mais dourada que as outras.</span></span></label></li>
+        <li><label><input type="checkbox" id="q7"><span class="t"><b>Botões firmes</b><span>Costurados com haste, alinhados.</span></span></label></li>
+        <li><label><input type="checkbox" id="q8"><span class="t"><b>Peça passada e sem fios</b><span>Pronta para ser fotografada.</span></span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">07</span><h2>O que evitar</h2></div>
+    <ul class="avoid">
+      <li>Dourado e miçangas furta-cor em qualquer parte da peça.</li>
+      <li>Pedra vermelha sobre o vermelho: some e deixa a peça sem foco.</li>
+      <li>Espalhar cristais soltos fora do desenho.</li>
+      <li>Bordar a barra, os punhos ou os bolsos.</li>
+      <li>Bordar antes de ajustar o corte.</li>
+      <li>Descrever o tecido como lã ou outra fibra sem confirmar pela etiqueta.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="mono">08</span><h2>Etiqueta e descrição na loja</h2></div>
+    <div class="two">
+      <div class="label-box">
+        <span class="label">Etiqueta interna sugerida</span>
+        <span class="brand">OMBRE</span>
+        <div class="lines"><span>Pièce unique · Nº 001</span><span>Vintage transformé à la main</span><span>Composição conforme etiqueta original</span></div>
+      </div>
+      <div class="note" style="justify-content:center">
+        <b>Seja transparente, isso valoriza a peça</b>
+        <span>Na loja, diga que é um blazer vintage transformado à mão, peça única. Informe a composição real do tecido, que o forro é de seda e quantas horas de bordado levou. "OMBRE" é o nome provisório e muda quando a marca tiver nome.</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>Ficha BLZ-001 · As caixas marcadas ficam salvas só neste navegador.</footer>
+</div>
+
+<script>
+(function () {
+  const KEY = 'blz001-checks';
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { state = {}; }
+  const boxes = Array.from(document.querySelectorAll('.checks input[type=checkbox]'));
+  const progress = () => {
+    const count = (sel) => { const b = Array.from(document.querySelectorAll(sel + ' input')); return `${b.filter(x => x.checked).length} de ${b.length}`; };
+    document.getElementById('matProgress').textContent = count('[data-group=mat]');
+    document.getElementById('stepProgress').textContent = count('[data-group=step]');
+  };
+  boxes.forEach((b) => {
+    b.checked = !!state[b.id];
+    b.addEventListener('change', () => {
+      state[b.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      progress();
+    });
+  });
+  progress();
+})();
+</script>
