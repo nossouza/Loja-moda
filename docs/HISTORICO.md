@@ -58,10 +58,17 @@ Registro das conversas e decisões, do começo até dezembro de 2026, em ordem.
 - Avaliação do Claude: grande credibilidade (TV, podcast, palestras, clientes), boa comunicação em vídeo, mas visual sem padrão e público brasileiro.
 - Recomendação: manter esse perfil como pessoal, da fundadora e consultora; criar um perfil separado para a marca, em inglês (e francês), com o visual do site; usar TV e palestras como prova na página "The Maison".
 
+## 11. Decisão: anonimato e marca masculina e feminina
+- A marca será **masculina e feminina**.
+- **A dona não quer ser exposta.** A experiência é bagagem, mas a marca não será assinada com o nome dela. A ideia é a marca ser desejada antes de saberem quem está por trás; quando souberem, vão entender a marca. Não ligar a marca, por enquanto, à origem no interior do Brasil.
+- A história pode aparecer no site, mas de forma anônima. A revelação virá aos poucos, quando ela decidir.
+- Isso substitui a recomendação anterior de usar TV e palestras na página "The Maison".
+- O perfil pessoal antigo fica como está. Um perfil novo para a marca será criado mais para frente (talvez não no Instagram).
+- Planos pessoais: começar aulas de francês e, depois, cursos para entrar no mundo da moda no Canadá. Uma coisa de cada vez.
+
 ## Perguntas em aberto
 1. Em que cidade do Canadá a dona está.
-2. Se a marca será feminina, masculina ou as duas.
-3. O nome da marca nova.
+2. O nome da marca nova.
 5. Prints do Instagram `consultoriadeimagem.no` para avaliação.
 6. Composição e etiqueta do blazer vermelho.
 7. Fotos das peças reais e dados de cada uma para a loja.

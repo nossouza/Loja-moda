@@ -19,6 +19,14 @@ Leia também `docs/HISTORICO.md`, que tem o histórico completo das conversas e 
 - Em Londrina teve quadro sobre moda em dois canais de TV, deu palestras sobre imagem por anos e participou de podcast. Tinha grande reconhecimento no mercado local.
 - Nunca teve uma marca de luxo, mas conhece bem o mercado. **Objetivo: transformar a experiência numa marca de luxo desejada, no Canadá.**
 
+## Regra de anonimato (decisão da dona, muito importante)
+- **A marca é a estrela, não a pessoa.** As peças devem ser desejadas antes de alguém saber quem está por trás.
+- Em tudo o que for da marca (site, perfis, etiquetas, textos, imprensa): **não usar nome, rosto, Londrina, Brasil, TV, palestras, Teodoro nem o perfil `consultoriadeimagem.no`**.
+- A assinatura é "uma pessoa com experiência" / o ateliê / a casa. A história pode ser contada de forma anônima.
+- Algum dia, aos poucos, a história pessoal pode ser revelada. Só quando a dona decidir.
+- O perfil pessoal antigo fica como está e não deve ser ligado à marca.
+- A marca será **masculina e feminina**.
+
 ## A loja (este repositório)
 - Node 22 + Express, dados em JSON (`data/`), vitrine em `public/` (inglês, para o público canadense), painel admin em português em `/admin.html` (senha padrão `admin123`, trocar com `ADMIN_PASSWORD`).
 - Moeda CAD, impostos por província em `config.js`, Stripe com `STRIPE_SECRET_KEY` (sem chave, roda em modo demonstração).
