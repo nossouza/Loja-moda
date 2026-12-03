@@ -46,11 +46,15 @@ Registro das conversas e decisões, do começo até dezembro de 2026, em ordem.
 - A dona contou a sua trajetória (ver `CLAUDE.md`). Pediu que o Claude auxilie, mas que as decisões técnicas sejam dela.
 - Pontos levantados pelo Claude para virar casa de luxo: assinatura reconhecível (alfaiataria com bordado de joia); começar pelo **sob medida**; nome novo e registrado no CIPO; etiquetas no Canadá com composição em inglês e francês e identificação do vendedor (número CA); site em francês para Québec; fornecedores de tecido de luxo; experiência de atendimento; credibilidade e clientela; manter ajustes e consertos separados da marca.
 
+## 9. Decisão: começar pequeno
+- Sem espaço, sem máquina profissional e sem orçamento por enquanto. O sob medida fica para depois.
+- **Começo com upcycling e peças prontas transformadas à mão**, crescendo aos poucos.
+- Sugestões do Claude: bases de brechó com fibra natural e boa construção; lançamentos de 3 a 5 peças numeradas; fotos caseiras com tecido preto e uma lâmpada; site só vai ao ar com pelo menos 5 peças prontas (hospedagem tem custo); vender antes pelo Instagram com link de pagamento do Stripe; registro simples como autônoma; GST/HST obrigatório só acima de CA$30.000 por ano (confirmar); etiqueta bilíngue obrigatória; reinvestir o lucro em materiais, máquina, espaço e depois sob medida.
+
 ## Perguntas em aberto
 1. Em que cidade do Canadá a dona está.
 2. Se a marca será feminina, masculina ou as duas.
 3. O nome da marca nova.
-4. O orçamento para começar.
 5. Prints do Instagram `consultoriadeimagem.no` para avaliação.
 6. Composição e etiqueta do blazer vermelho.
 7. Fotos das peças reais e dados de cada uma para a loja.
