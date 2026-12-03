@@ -51,6 +51,13 @@ Registro das conversas e decisões, do começo até dezembro de 2026, em ordem.
 - **Começo com upcycling e peças prontas transformadas à mão**, crescendo aos poucos.
 - Sugestões do Claude: bases de brechó com fibra natural e boa construção; lançamentos de 3 a 5 peças numeradas; fotos caseiras com tecido preto e uma lâmpada; site só vai ao ar com pelo menos 5 peças prontas (hospedagem tem custo); vender antes pelo Instagram com link de pagamento do Stripe; registro simples como autônoma; GST/HST obrigatório só acima de CA$30.000 por ano (confirmar); etiqueta bilíngue obrigatória; reinvestir o lucro em materiais, máquina, espaço e depois sob medida.
 
+## 10. Perfil pessoal e credibilidade
+- Instagram `consultoriadeimagem.no` (Noely Souza, "Consultor de imagem"), do tempo em Londrina: cerca de 3.300 seguidores e 157 posts. Destaques: Clientes, Noivos, Consultoria, Trip, Dicas, Sapatos, Dúvidas.
+- Em Londrina: quadro sobre moda em dois canais de TV (semanal ou quinzenal), participação em podcast, palestras sobre imagem por muitos anos.
+- O conteúdo mostra muita alfaiataria masculina (ternos de três peças, gravatas, coletes) e clientes reais.
+- Avaliação do Claude: grande credibilidade (TV, podcast, palestras, clientes), boa comunicação em vídeo, mas visual sem padrão e público brasileiro.
+- Recomendação: manter esse perfil como pessoal, da fundadora e consultora; criar um perfil separado para a marca, em inglês (e francês), com o visual do site; usar TV e palestras como prova na página "The Maison".
+
 ## Perguntas em aberto
 1. Em que cidade do Canadá a dona está.
 2. Se a marca será feminina, masculina ou as duas.

@@ -16,6 +16,7 @@ Leia também `docs/HISTORICO.md`, que tem o histórico completo das conversas e 
 - Nos 10 anos antes de vir para o Canadá: teve alfaiataria própria e trabalhou na alfaiataria do pai (atendimento, organização, gestão da empresa, ajustes, montagem de camisas).
 - Fundou a marca **Teodoro**, que ainda existe mas **não é mais dela**. Não usar esse nome.
 - Hoje mora no Canadá e trabalha também com consultoria de imagem (Instagram `consultoriadeimagem.no`, que o Claude não consegue abrir; pedir prints).
+- Em Londrina teve quadro sobre moda em dois canais de TV, deu palestras sobre imagem por anos e participou de podcast. Tinha grande reconhecimento no mercado local.
 - Nunca teve uma marca de luxo, mas conhece bem o mercado. **Objetivo: transformar a experiência numa marca de luxo desejada, no Canadá.**
 
 ## A loja (este repositório)
