@@ -62,6 +62,7 @@ Registro das conversas e decisões, do começo até dezembro de 2026, em ordem.
 - A marca será **masculina e feminina**.
 - **A dona não quer ser exposta.** A experiência é bagagem, mas a marca não será assinada com o nome dela. A ideia é a marca ser desejada antes de saberem quem está por trás; quando souberem, vão entender a marca. Não ligar a marca, por enquanto, à origem no interior do Brasil.
 - A história pode aparecer no site, mas de forma anônima. A revelação virá aos poucos, quando ela decidir.
+- O motivo: evitar o pré-julgamento ("não tem estudo", "não é ninguém"). As peças devem ser reconhecidas pela **criatividade, bom gosto e qualidade**, deixando a pergunta "quem fez isso?".
 - Isso substitui a recomendação anterior de usar TV e palestras na página "The Maison".
 - O perfil pessoal antigo fica como está. Um perfil novo para a marca será criado mais para frente (talvez não no Instagram).
 - Planos pessoais: começar aulas de francês e, depois, cursos para entrar no mundo da moda no Canadá. Uma coisa de cada vez.
